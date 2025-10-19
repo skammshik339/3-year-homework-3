@@ -1,0 +1,8 @@
+.student-name{
+    width: 45.5%;
+    height: 90%;
+    border: solid black 3px;
+    text-align: center;
+    font-size: 25px;
+    border-radius: 5px;
+}

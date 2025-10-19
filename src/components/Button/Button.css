@@ -1,0 +1,10 @@
+.add{
+    width: 49.5%;
+    height: 90%;
+    border: dashed black 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    border-radius: 5px;
+}
